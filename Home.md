@@ -1,5 +1,8 @@
 Welcome to the ex20250310 wiki!
 
+[[C언어 주요 문법]]
+
+
 [클릭하면 다음으로](https://www.daum.net)
 
 # 첫 번째 제목 1
